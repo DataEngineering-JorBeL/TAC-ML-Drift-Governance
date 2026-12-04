@@ -1,0 +1,13 @@
+control,aprobado
+controles_congelamiento_aprobados,True
+integridad_challenger,True
+integridad_dataset,True
+politica_conservada,True
+champion_origen_conservado,True
+champion_run_original,True
+umbral_challenger_conservado,True
+prueba_final_correcta,True
+separacion_temporal_correcta,True
+sin_solapamiento_desarrollo_prueba,True
+ambiente_experimental,True
+sin_autorizacion_produccion_real,True

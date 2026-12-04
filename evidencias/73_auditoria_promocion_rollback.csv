@@ -1,0 +1,8 @@
+fecha_utc,modelo,accion,version_anterior,version_nueva,motivo,resultado,decision_gobernanza,ambiente,actor
+2026-12-04T13:50:12.755753+00:00,Incumplimiento_Crediticio,VERIFICACION_INICIAL,1,1,Smoke Test previo a la promocion,APROBADO,GOV-DRIFT-001,experimental,notebook_laboratorio_05
+2026-12-04T13:50:40.046273+00:00,Incumplimiento_Crediticio,PROMOCION_EXPERIMENTAL,1,2,Cumplimiento de criterios GOV-DRIFT-001,INICIADO,GOV-DRIFT-001,experimental,notebook_laboratorio_05
+2026-12-04T13:50:40.409319+00:00,Incumplimiento_Crediticio,PROMOCION_EXPERIMENTAL,1,2,Cumplimiento de criterios GOV-DRIFT-001,EXITOSO,GOV-DRIFT-001,experimental,notebook_laboratorio_05
+2026-12-04T13:50:52.166441+00:00,Incumplimiento_Crediticio,ROLLBACK_SIMULADO,2,1,Prueba experimental de recuperacion,INICIADO,GOV-DRIFT-001,experimental,notebook_laboratorio_05
+2026-12-04T13:50:52.467336+00:00,Incumplimiento_Crediticio,ROLLBACK_SIMULADO,2,1,Prueba experimental de recuperacion,EXITOSO,GOV-DRIFT-001,experimental,notebook_laboratorio_05
+2026-12-04T13:51:04.742715+00:00,Incumplimiento_Crediticio,ROLL_FORWARD,1,2,Finalizacion satisfactoria de prueba de rollback,INICIADO,GOV-DRIFT-001,experimental,notebook_laboratorio_05
+2026-12-04T13:51:04.999480+00:00,Incumplimiento_Crediticio,ROLL_FORWARD,1,2,Finalizacion satisfactoria de prueba de rollback,EXITOSO,GOV-DRIFT-001,experimental,notebook_laboratorio_05

@@ -1,0 +1,23 @@
+services:
+  jupyter:
+    image: tac-ml-python:1.0
+    container_name: tac-jupyter
+    ports:
+      - "127.0.0.1:8888:8888"
+    volumes:
+      - ./:/app
+    environment:
+      TZ: America/Lima
+    restart: unless-stopped
+  mlflow:
+    image: tac-ml-python:1.0
+    container_name: tac-mlflow
+    working_dir: /app
+    command: ["mlflow", "server", "--host", "0.0.0.0", "--port", "5000", "--backend-store-uri", "sqlite:////app/mlflow/mlflow.db", "--serve-artifacts", "--artifacts-destination", "/app/mlflow/artifacts"]
+    ports:
+      - "127.0.0.1:5000:5000"
+    volumes:
+      - ./:/app
+    environment:
+      TZ: America/Lima
+    restart: unless-stopped

@@ -1,0 +1,70 @@
+{
+    "nombre_modelo": "Incumplimiento_Crediticio",
+    "algoritmo": "Logistic Regression",
+    "version_experimental": "2.0",
+    "estado": "CONGELADO_PENDIENTE_EVALUACION",
+    "version_champion_origen": "1",
+    "archivo_modelo": "logistic_regression_challenger_v2.joblib",
+    "sha256_modelo": "1a8a7225b6504a5c461037b5ad219a8ece6c860d5fcb46f8f96d84bebd98e746",
+    "dataset_sha256": "b1e651bac884d244f83abba3710a897308b42c597c68269902b6ef5ec70d7e7b",
+    "estrategia_reentrenamiento": "Sliding Window",
+    "meses_entrenamiento": [
+        6,
+        7,
+        8,
+        9
+    ],
+    "mes_validacion": 10,
+    "meses_prueba_reservados": [
+        11,
+        12
+    ],
+    "registros_entrenamiento": 20000,
+    "registros_validacion": 5000,
+    "variables_predictoras": [
+        "ingreso_mensual",
+        "deuda_total",
+        "cuota_mensual",
+        "ratio_endeudamiento",
+        "atrasos_6m",
+        "antiguedad_laboral_meses",
+        "creditos_activos",
+        "utilizacion_credito"
+    ],
+    "variable_objetivo": "es_incumplimiento",
+    "hiperparametros": {
+        "C": 1,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": null,
+        "max_iter": 1000,
+        "multi_class": "deprecated",
+        "n_jobs": null,
+        "penalty": "l2",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "umbral_clasificacion": 0.3,
+    "metricas_validacion": {
+        "accuracy": 0.7622,
+        "precision": 0.7483613565118268,
+        "recall": 0.8956343792633015,
+        "f1": 0.8154013351963981,
+        "auc_roc": 0.8393571502080688,
+        "average_precision": 0.8756345934919594,
+        "brier_score": 0.16529996391860427
+    },
+    "criterios_promocion": {
+        "mejora_minima_auc": 0.02,
+        "tolerancia_recall": 0.0,
+        "tolerancia_brier": 0.0
+    },
+    "tiempo_entrenamiento_seg": 0.4624429760001476,
+    "fecha_congelamiento_utc": "2026-12-04T13:31:56.717393+00:00",
+    "produccion_real_autorizada": false
+}

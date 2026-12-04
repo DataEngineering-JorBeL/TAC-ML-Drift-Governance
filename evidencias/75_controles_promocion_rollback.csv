@@ -1,0 +1,14 @@
+control,aprobado
+requisitos_promocion_aprobados,True
+promocion_version_correcta,True
+rollback_version_correcta,True
+rollback_probabilidades_correctas,True
+rollback_predicciones_correctas,True
+rollback_umbral_correcto,True
+restablecimiento_correcto,True
+champion_final_correcto,True
+version_anterior_preservada,True
+umbral_final_correcto,True
+probabilidades_finales_correctas,True
+auditoria_almacenada,True
+produccion_real_no_autorizada,True

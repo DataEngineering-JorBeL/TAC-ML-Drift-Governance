@@ -1,0 +1,331 @@
+{
+    "identificacion": {
+        "nombre_modelo": "Incumplimiento_Crediticio",
+        "version_experimental": "2.0",
+        "version_registry": "2",
+        "algoritmo": "Logistic Regression",
+        "run_id": "a76960cd63b74a54aa3bd326c21762c6",
+        "alias": "champion",
+        "model_uri": "models:/Incumplimiento_Crediticio/2",
+        "fecha_documentacion_utc": "2026-12-04T13:54:15.612946+00:00"
+    },
+    "proposito": {
+        "descripcion": "Estimar la probabilidad de incumplimiento crediticio en un escenario sintetico.",
+        "ambiente": "experimental",
+        "usos_permitidos": [
+            "Investigacion academica",
+            "Experimentacion de Machine Learning",
+            "Evaluacion de Data Drift y Concept Drift",
+            "Demostracion de gobernanza MLOps",
+            "Pruebas de registro, promocion y rollback"
+        ],
+        "usos_no_autorizados": [
+            "Aprobacion automatica de creditos reales",
+            "Rechazo automatizado de solicitudes crediticias",
+            "Evaluacion de solvencia de personas reales",
+            "Despliegue productivo sin validacion independiente"
+        ]
+    },
+    "datos": {
+        "tipo": "Sintetico",
+        "total_registros": 60000,
+        "registros_por_mes": 5000,
+        "meses_entrenamiento": [
+            6,
+            7,
+            8,
+            9
+        ],
+        "registros_entrenamiento": 20000,
+        "mes_validacion": 10,
+        "registros_validacion": 5000,
+        "meses_prueba": [
+            11,
+            12
+        ],
+        "registros_prueba": 10000,
+        "variables_predictoras": [
+            "ingreso_mensual",
+            "deuda_total",
+            "cuota_mensual",
+            "ratio_endeudamiento",
+            "atrasos_6m",
+            "antiguedad_laboral_meses",
+            "creditos_activos",
+            "utilizacion_credito"
+        ],
+        "variable_objetivo": "es_incumplimiento",
+        "dataset_sha256": "b1e651bac884d244f83abba3710a897308b42c597c68269902b6ef5ec70d7e7b"
+    },
+    "configuracion_tecnica": {
+        "pipeline": [
+            "StandardScaler",
+            "Logistic Regression"
+        ],
+        "hiperparametros": {
+            "C": 1,
+            "class_weight": null,
+            "dual": false,
+            "fit_intercept": true,
+            "intercept_scaling": 1,
+            "l1_ratio": null,
+            "max_iter": 1000,
+            "multi_class": "deprecated",
+            "n_jobs": null,
+            "penalty": "l2",
+            "random_state": 42,
+            "solver": "lbfgs",
+            "tol": 0.0001,
+            "verbose": 0,
+            "warm_start": false
+        },
+        "umbral": 0.3,
+        "modelo_sha256": "1a8a7225b6504a5c461037b5ad219a8ece6c860d5fcb46f8f96d84bebd98e746"
+    },
+    "rendimiento": {
+        "validacion_m10": {
+            "accuracy": 0.7622,
+            "precision": 0.7483613565118268,
+            "recall": 0.8956343792633015,
+            "f1": 0.8154013351963981,
+            "auc_roc": 0.8393571502080688,
+            "average_precision": 0.8756345934919594,
+            "brier_score": 0.16529996391860427
+        },
+        "prueba_m11_m12": {
+            "accuracy": 0.8341,
+            "precision": 0.8605059732958539,
+            "recall": 0.9401151631477928,
+            "f1": 0.8985507246376812,
+            "auc_roc": 0.8447112942165143,
+            "average_precision": 0.9465818279857678,
+            "brier_score": 0.137830116029666
+        },
+        "impacto_organizacional": {
+            "incumplimientos_adicionales_detectados": 560,
+            "reduccion_falsos_negativos_porcentaje": 54.474708171206224,
+            "falsos_positivos_adicionales": 117,
+            "errores_clasificacion_evitados": 443,
+            "variacion_precision": -0.0028701874979382147
+        }
+    },
+    "monitoreo": {
+        "modelo": "Incumplimiento_Crediticio",
+        "version": "2",
+        "alias": "champion",
+        "meses_referencia_drift": [
+            6,
+            7,
+            8,
+            9
+        ],
+        "mes_linea_base_predictiva": 10,
+        "metricas_linea_base": {
+            "accuracy": 0.7622,
+            "precision": 0.7483613565118268,
+            "recall": 0.8956343792633015,
+            "f1": 0.8154013351963981,
+            "auc_roc": 0.8393571502080688,
+            "average_precision": 0.8756345934919594,
+            "brier_score": 0.16529996391860427
+        },
+        "umbral_clasificacion": 0.3,
+        "frecuencia_calidad_datos": "Cada lote de datos",
+        "frecuencia_drift": "Mensual",
+        "frecuencia_metricas_predictivas": "Mensual, cuando existan etiquetas reales",
+        "psi_advertencia": 0.1,
+        "psi_critico": 0.25,
+        "caida_auc_critica": 0.05,
+        "caida_recall_critica": 0.05,
+        "caida_f1_critica": 0.05,
+        "limite_alerta_auc": 0.7893571502080687,
+        "minimo_variables_psi_critico": 2,
+        "periodos_persistencia": 2,
+        "ks_alpha": 0.05,
+        "ks_correccion": "Bonferroni",
+        "indicadores_complementarios": [
+            "brier_score",
+            "average_precision",
+            "prevalencia",
+            "brecha_probabilidad",
+            "latencia_inferencia"
+        ],
+        "reentrenamiento_automatico": false,
+        "promocion_automatica_produccion": false,
+        "requiere_aprobacion_humana_produccion": true,
+        "estado_linea_base": "PROVISIONAL_EXPERIMENTAL",
+        "ambiente": "experimental"
+    },
+    "gobernanza": {
+        "decision_id": "GOV-DRIFT-001",
+        "estado_aprobacion": "APROBADO_EXPERIMENTALMENTE",
+        "tipo_aprobacion": "Automatica experimental",
+        "aprobacion_humana_real": false,
+        "produccion_real_autorizada": false,
+        "criterios_promocion": {
+            "mejora_minima_auc": 0.02,
+            "tolerancia_recall": 0.0,
+            "tolerancia_brier": 0.0
+        },
+        "matriz_raci": [
+            {
+                "actividad": "Ingesta y calidad de datos",
+                "data_engineer": "R",
+                "data_scientist": "C",
+                "mlops_engineer": "C",
+                "model_risk_validator": "C",
+                "model_owner": "A",
+                "auditor": "I"
+            },
+            {
+                "actividad": "Entrenamiento del modelo",
+                "data_engineer": "C",
+                "data_scientist": "R",
+                "mlops_engineer": "C",
+                "model_risk_validator": "C",
+                "model_owner": "A",
+                "auditor": "I"
+            },
+            {
+                "actividad": "Validacion independiente",
+                "data_engineer": "C",
+                "data_scientist": "C",
+                "mlops_engineer": "C",
+                "model_risk_validator": "R",
+                "model_owner": "A",
+                "auditor": "I"
+            },
+            {
+                "actividad": "Monitoreo de drift",
+                "data_engineer": "R",
+                "data_scientist": "C",
+                "mlops_engineer": "R",
+                "model_risk_validator": "C",
+                "model_owner": "A",
+                "auditor": "I"
+            },
+            {
+                "actividad": "Evaluacion de reentrenamiento",
+                "data_engineer": "C",
+                "data_scientist": "R",
+                "mlops_engineer": "C",
+                "model_risk_validator": "C",
+                "model_owner": "A",
+                "auditor": "I"
+            },
+            {
+                "actividad": "Registro y versionamiento",
+                "data_engineer": "I",
+                "data_scientist": "C",
+                "mlops_engineer": "R",
+                "model_risk_validator": "C",
+                "model_owner": "A",
+                "auditor": "I"
+            },
+            {
+                "actividad": "Aprobacion de promocion",
+                "data_engineer": "I",
+                "data_scientist": "C",
+                "mlops_engineer": "C",
+                "model_risk_validator": "R",
+                "model_owner": "A",
+                "auditor": "I"
+            },
+            {
+                "actividad": "Promocion del modelo",
+                "data_engineer": "I",
+                "data_scientist": "C",
+                "mlops_engineer": "R",
+                "model_risk_validator": "C",
+                "model_owner": "A",
+                "auditor": "I"
+            },
+            {
+                "actividad": "Rollback",
+                "data_engineer": "I",
+                "data_scientist": "C",
+                "mlops_engineer": "R",
+                "model_risk_validator": "C",
+                "model_owner": "A",
+                "auditor": "I"
+            },
+            {
+                "actividad": "Auditoria de gobernanza",
+                "data_engineer": "C",
+                "data_scientist": "C",
+                "mlops_engineer": "C",
+                "model_risk_validator": "C",
+                "model_owner": "A",
+                "auditor": "R"
+            }
+        ],
+        "runbook": [
+            {
+                "evento": "Fallo de calidad de datos",
+                "prioridad": "CRITICA",
+                "accion": "Bloquear lote e investigar origen",
+                "responsable": "Data Engineer"
+            },
+            {
+                "evento": "PSI entre 0.10 y 0.25",
+                "prioridad": "MEDIA",
+                "accion": "Investigar cambios de distribucion",
+                "responsable": "Data Engineer"
+            },
+            {
+                "evento": "Una variable con PSI critico",
+                "prioridad": "ALTA",
+                "accion": "Investigacion prioritaria",
+                "responsable": "Data Scientist"
+            },
+            {
+                "evento": "Dos o mas variables con PSI critico",
+                "prioridad": "ALTA",
+                "accion": "Evaluar necesidad de reentrenamiento",
+                "responsable": "Data Scientist"
+            },
+            {
+                "evento": "Degradacion predictiva",
+                "prioridad": "CRITICA",
+                "accion": "Evaluar reentrenamiento y riesgos",
+                "responsable": "Model Owner"
+            },
+            {
+                "evento": "Fallo funcional del nuevo modelo",
+                "prioridad": "CRITICA",
+                "accion": "Evaluar rollback a version anterior",
+                "responsable": "MLOps Engineer"
+            },
+            {
+                "evento": "Etiquetas reales no disponibles",
+                "prioridad": "MEDIA",
+                "accion": "Monitorear datos y esperar etiquetas",
+                "responsable": "Data Engineer"
+            },
+            {
+                "evento": "Challenger no supera criterios",
+                "prioridad": "ALTA",
+                "accion": "No promover e investigar alternativas",
+                "responsable": "Model Risk Validator"
+            }
+        ]
+    },
+    "continuidad_operativa": {
+        "version_activa": "2",
+        "version_recuperacion": "1",
+        "alias_recuperacion": "previous_champion",
+        "rollback_verificado": true
+    },
+    "limitaciones": [
+        "Dataset completamente sintetico.",
+        "Data Drift y Concept Drift disenados de forma controlada.",
+        "Prevalencia elevada de incumplimiento en M11 y M12.",
+        "No se evaluaron formalmente sesgos ni equidad.",
+        "Disponibilidad retrospectiva de etiquetas.",
+        "El mecanismo generador favorece potencialmente a Logistic Regression.",
+        "M11 y M12 utilizados para la decision de promocion.",
+        "No existe autorizacion para decisiones crediticias reales.",
+        "No se implemento un endpoint de produccion.",
+        "La auditoria JSONL local no es inmutable."
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "dataset": "clientes_crediticios",
+    "version": "1.0",
+    "tipo": "sintetico",
+    "finalidad": "experimentacion academica",
+    "fecha_generacion_utc": "2026-12-03T21:58:31.249667+00:00",
+    "semilla": 42,
+    "registros": 60000,
+    "columnas": 11,
+    "periodos": 12,
+    "registros_por_mes": 5000,
+    "inicio_drift": 7,
+    "fin_transicion_drift": 12,
+    "variables_predictoras": [
+        "ingreso_mensual",
+        "deuda_total",
+        "cuota_mensual",
+        "ratio_endeudamiento",
+        "atrasos_6m",
+        "antiguedad_laboral_meses",
+        "creditos_activos",
+        "utilizacion_credito"
+    ],
+    "variable_objetivo": "es_incumplimiento",
+    "controles_calidad_aprobados": 18,
+    "sha256_csv": "af1fd208bcaa49f037338da9070d7c51b49cfeae4a87982783275d7e6f4f993b",
+    "sha256_parquet": "b1e651bac884d244f83abba3710a897308b42c597c68269902b6ef5ec70d7e7b"
+}

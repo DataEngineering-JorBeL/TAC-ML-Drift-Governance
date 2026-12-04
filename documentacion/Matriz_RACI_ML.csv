@@ -1,0 +1,11 @@
+actividad,data_engineer,data_scientist,mlops_engineer,model_risk_validator,model_owner,auditor
+Ingesta y calidad de datos,R,C,C,C,A,I
+Entrenamiento del modelo,C,R,C,C,A,I
+Validacion independiente,C,C,C,R,A,I
+Monitoreo de drift,R,C,R,C,A,I
+Evaluacion de reentrenamiento,C,R,C,C,A,I
+Registro y versionamiento,I,C,R,C,A,I
+Aprobacion de promocion,I,C,C,R,A,I
+Promocion del modelo,I,C,R,C,A,I
+Rollback,I,C,R,C,A,I
+Auditoria de gobernanza,C,C,C,C,A,R

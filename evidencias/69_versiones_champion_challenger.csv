@@ -1,0 +1,3 @@
+alias,version,estado,run_id,umbral,aprobacion
+champion,1,READY,8bc47d2ff80d4b86af4557d8d0f18415,0.25,aprobado_experimentalmente
+challenger,2,READY,a76960cd63b74a54aa3bd326c21762c6,0.3,aprobado_experimentalmente

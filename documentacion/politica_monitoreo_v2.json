@@ -1,0 +1,47 @@
+{
+    "modelo": "Incumplimiento_Crediticio",
+    "version": "2",
+    "alias": "champion",
+    "meses_referencia_drift": [
+        6,
+        7,
+        8,
+        9
+    ],
+    "mes_linea_base_predictiva": 10,
+    "metricas_linea_base": {
+        "accuracy": 0.7622,
+        "precision": 0.7483613565118268,
+        "recall": 0.8956343792633015,
+        "f1": 0.8154013351963981,
+        "auc_roc": 0.8393571502080688,
+        "average_precision": 0.8756345934919594,
+        "brier_score": 0.16529996391860427
+    },
+    "umbral_clasificacion": 0.3,
+    "frecuencia_calidad_datos": "Cada lote de datos",
+    "frecuencia_drift": "Mensual",
+    "frecuencia_metricas_predictivas": "Mensual, cuando existan etiquetas reales",
+    "psi_advertencia": 0.1,
+    "psi_critico": 0.25,
+    "caida_auc_critica": 0.05,
+    "caida_recall_critica": 0.05,
+    "caida_f1_critica": 0.05,
+    "limite_alerta_auc": 0.7893571502080687,
+    "minimo_variables_psi_critico": 2,
+    "periodos_persistencia": 2,
+    "ks_alpha": 0.05,
+    "ks_correccion": "Bonferroni",
+    "indicadores_complementarios": [
+        "brier_score",
+        "average_precision",
+        "prevalencia",
+        "brecha_probabilidad",
+        "latencia_inferencia"
+    ],
+    "reentrenamiento_automatico": false,
+    "promocion_automatica_produccion": false,
+    "requiere_aprobacion_humana_produccion": true,
+    "estado_linea_base": "PROVISIONAL_EXPERIMENTAL",
+    "ambiente": "experimental"
+}

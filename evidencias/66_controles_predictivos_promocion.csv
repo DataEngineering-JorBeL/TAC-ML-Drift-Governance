@@ -1,0 +1,4 @@
+control,operador,valor_requerido,valor_observado,aprobado
+Mejora minima AUC-ROC,>=,0.02,0.048237927707527106,True
+Conservacion del Recall,>=,-0.0,0.07165706973768404,True
+Conservacion del Brier Score,<=,0.0,-0.06243789549587564,True

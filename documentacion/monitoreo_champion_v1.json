@@ -1,0 +1,44 @@
+{
+  "nombre_modelo": "Incumplimiento_Crediticio",
+  "version_modelo": "1",
+  "umbral_clasificacion": 0.25,
+  "dataset_sha256": "b1e651bac884d244f83abba3710a897308b42c597c68269902b6ef5ec70d7e7b",
+  "meses_referencia": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "mes_validacion": 5,
+  "meses_monitoreo": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "meses_prueba_reservados": [
+    11,
+    12
+  ],
+  "politicas": {
+    "psi_advertencia": 0.1,
+    "psi_critico": 0.25,
+    "min_variables_criticas": 2,
+    "caida_auc": 0.05,
+    "caida_recall": 0.05,
+    "caida_f1": 0.05,
+    "periodos_persistencia": 2,
+    "ks_alpha": 0.05,
+    "ks_correccion": "Bonferroni",
+    "ks_numero_pruebas": 25
+  },
+  "eventos": {
+    "primer_mes_ks_significativo": 7,
+    "primer_mes_advertencia_psi": 7,
+    "primer_mes_psi_critico": 8,
+    "primer_mes_drift_persistente": 8,
+    "primer_mes_degradacion": 10,
+    "primer_mes_evaluacion_reentrenamiento": 9
+  }
+}

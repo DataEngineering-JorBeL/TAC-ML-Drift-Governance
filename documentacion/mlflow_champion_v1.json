@@ -1,0 +1,19 @@
+{
+  "nombre_modelo": "Incumplimiento_Crediticio",
+  "algoritmo": "Logistic Regression",
+  "version_registry": "1",
+  "version_experimental": "1.0",
+  "run_id": "8bc47d2ff80d4b86af4557d8d0f18415",
+  "alias": "champion",
+  "model_uri": "models:/Incumplimiento_Crediticio@champion",
+  "umbral_clasificacion": 0.25,
+  "estado_aprobacion": "aprobado_experimentalmente",
+  "metricas_linea_base": {
+    "accuracy": 0.8648,
+    "precision": 0.47885572139303484,
+    "recall": 0.5996884735202492,
+    "f1": 0.5325034578146611,
+    "auc_roc": 0.8606851866942881,
+    "average_precision": 0.5367223253483228
+  }
+}

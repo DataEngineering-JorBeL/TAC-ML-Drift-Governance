@@ -1,0 +1,11 @@
+actividad,cantidad_responsables_R,cantidad_responsables_A,aprobado
+Ingesta y calidad de datos,1,1,True
+Entrenamiento del modelo,1,1,True
+Validacion independiente,1,1,True
+Monitoreo de drift,2,1,True
+Evaluacion de reentrenamiento,1,1,True
+Registro y versionamiento,1,1,True
+Aprobacion de promocion,1,1,True
+Promocion del modelo,1,1,True
+Rollback,1,1,True
+Auditoria de gobernanza,1,1,True

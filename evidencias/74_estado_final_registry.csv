@@ -1,0 +1,3 @@
+alias,version,estado,umbral,rol,estado_promocion,run_id
+champion,2,READY,0.3,champion,promovido_experimentalmente,a76960cd63b74a54aa3bd326c21762c6
+previous_champion,1,READY,0.25,previous_champion,version_historica_disponible,8bc47d2ff80d4b86af4557d8d0f18415

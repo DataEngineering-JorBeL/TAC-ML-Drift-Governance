@@ -1,0 +1,25 @@
+{
+  "nombre_modelo": "Logistic Regression",
+  "umbral_clasificacion": 0.25,
+  "variables_predictoras": [
+    "ingreso_mensual",
+    "deuda_total",
+    "cuota_mensual",
+    "ratio_endeudamiento",
+    "atrasos_6m",
+    "antiguedad_laboral_meses",
+    "creditos_activos",
+    "utilizacion_credito"
+  ],
+  "variable_objetivo": "es_incumplimiento",
+  "sha256_dataset": "b1e651bac884d244f83abba3710a897308b42c597c68269902b6ef5ec70d7e7b",
+  "sha256_modelo": "038049c4f4141473f3b3a5ce9f0cccf008005ba2ebd8ab782d08e300821a7629",
+  "metricas_linea_base": {
+    "accuracy": 0.8648,
+    "precision": 0.47885572139303484,
+    "recall": 0.5996884735202492,
+    "f1": 0.5325034578146611,
+    "auc_roc": 0.8606851866942881,
+    "average_precision": 0.5367223253483228
+  }
+}

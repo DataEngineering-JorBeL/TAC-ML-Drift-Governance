@@ -1,0 +1,17 @@
+{
+  "experimento": "TAC_Monitoreo_Crediticio",
+  "experiment_id": "2",
+  "run_id_monitoreo": "1a7a3a780ed24e6d9c889721129da1f3",
+  "modelo_registrado": "Incumplimiento_Crediticio",
+  "version_monitoreada": "1",
+  "run_id_modelo_original": "8bc47d2ff80d4b86af4557d8d0f18415",
+  "dataset_sha256": "b1e651bac884d244f83abba3710a897308b42c597c68269902b6ef5ec70d7e7b",
+  "eventos": {
+    "primer_mes_ks_significativo": 7,
+    "primer_mes_advertencia_psi": 7,
+    "primer_mes_psi_critico": 8,
+    "primer_mes_drift_persistente": 8,
+    "primer_mes_degradacion": 10,
+    "primer_mes_evaluacion_reentrenamiento": 9
+  }
+}

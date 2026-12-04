@@ -1,0 +1,182 @@
+{
+    "titulo": "Deteccion de drift y gobernanza de modelos de Machine Learning en entornos de datos dinamicos",
+    "caso_estudio": "Prediccion de incumplimiento crediticio",
+    "ambiente": "experimental",
+    "laboratorios_completados": 5,
+    "dataset": {
+        "dataset": "clientes_crediticios",
+        "version": "1.0",
+        "tipo": "sintetico",
+        "finalidad": "experimentacion academica",
+        "fecha_generacion_utc": "2026-12-03T21:58:31.249667+00:00",
+        "semilla": 42,
+        "registros": 60000,
+        "columnas": 11,
+        "periodos": 12,
+        "registros_por_mes": 5000,
+        "inicio_drift": 7,
+        "fin_transicion_drift": 12,
+        "variables_predictoras": [
+            "ingreso_mensual",
+            "deuda_total",
+            "cuota_mensual",
+            "ratio_endeudamiento",
+            "atrasos_6m",
+            "antiguedad_laboral_meses",
+            "creditos_activos",
+            "utilizacion_credito"
+        ],
+        "variable_objetivo": "es_incumplimiento",
+        "controles_calidad_aprobados": 18,
+        "sha256_csv": "af1fd208bcaa49f037338da9070d7c51b49cfeae4a87982783275d7e6f4f993b",
+        "sha256_parquet": "b1e651bac884d244f83abba3710a897308b42c597c68269902b6ef5ec70d7e7b"
+    },
+    "eventos_drift": {
+        "primer_mes_ks_significativo": 7,
+        "primer_mes_advertencia_psi": 7,
+        "primer_mes_psi_critico": 8,
+        "primer_mes_drift_persistente": 8,
+        "primer_mes_degradacion": 10,
+        "primer_mes_evaluacion_reentrenamiento": 9
+    },
+    "metricas_champion_original": {
+        "periodo": "M11-M12",
+        "registros": 10000,
+        "umbral": 0.25,
+        "accuracy": 0.7898,
+        "precision": 0.8633761607937921,
+        "recall": 0.8684580934101087,
+        "f1": 0.8659096708343965,
+        "auc_roc": 0.7964733665089871,
+        "average_precision": 0.9276189931658292,
+        "brier_score": 0.20026801152554163
+    },
+    "metricas_champion_final": {
+        "periodo": "M11-M12",
+        "registros": 10000,
+        "umbral": 0.3,
+        "accuracy": 0.8341,
+        "precision": 0.8605059732958539,
+        "recall": 0.9401151631477928,
+        "f1": 0.8985507246376812,
+        "auc_roc": 0.8447112942165143,
+        "average_precision": 0.9465818279857678,
+        "brier_score": 0.137830116029666
+    },
+    "impacto_organizacional": {
+        "incumplimientos_adicionales_detectados": 560,
+        "reduccion_falsos_negativos_porcentaje": 54.474708171206224,
+        "falsos_positivos_adicionales": 117,
+        "errores_clasificacion_evitados": 443,
+        "variacion_precision": -0.0028701874979382147
+    },
+    "decision_gobernanza": "APROBADO_EXPERIMENTALMENTE",
+    "champion_final": {
+        "nombre_modelo": "Incumplimiento_Crediticio",
+        "algoritmo": "Logistic Regression",
+        "version_registry": "2",
+        "version_experimental": "2.0",
+        "run_id": "a76960cd63b74a54aa3bd326c21762c6",
+        "alias": "champion",
+        "model_uri": "models:/Incumplimiento_Crediticio/2",
+        "model_uri_alias": "models:/Incumplimiento_Crediticio@champion",
+        "umbral_clasificacion": 0.3,
+        "version_anterior": "1",
+        "alias_version_anterior": "previous_champion",
+        "estado_aprobacion": "aprobado_experimentalmente",
+        "estado_promocion": "promovido_experimentalmente",
+        "metricas_linea_base_validacion": {
+            "accuracy": 0.7622,
+            "precision": 0.7483613565118268,
+            "recall": 0.8956343792633015,
+            "f1": 0.8154013351963981,
+            "auc_roc": 0.8393571502080688,
+            "average_precision": 0.8756345934919594,
+            "brier_score": 0.16529996391860427
+        },
+        "mes_validacion": 10,
+        "meses_referencia_drift": [
+            6,
+            7,
+            8,
+            9
+        ],
+        "metricas_prueba": {
+            "accuracy": 0.8341,
+            "precision": 0.8605059732958539,
+            "recall": 0.9401151631477928,
+            "f1": 0.8985507246376812,
+            "auc_roc": 0.8447112942165143,
+            "average_precision": 0.9465818279857678,
+            "brier_score": 0.137830116029666
+        },
+        "dataset_sha256": "b1e651bac884d244f83abba3710a897308b42c597c68269902b6ef5ec70d7e7b",
+        "modelo_sha256": "1a8a7225b6504a5c461037b5ad219a8ece6c860d5fcb46f8f96d84bebd98e746",
+        "rollback_verificado": true,
+        "produccion_real_autorizada": false,
+        "fecha_promocion_utc": "2026-12-04T13:51:42.108212+00:00"
+    },
+    "controles": [
+        {
+            "etapa": "Congelamiento",
+            "total_controles": 9,
+            "aprobados": 9,
+            "no_aprobados": 0
+        },
+        {
+            "etapa": "Predictivos",
+            "total_controles": 3,
+            "aprobados": 3,
+            "no_aprobados": 0
+        },
+        {
+            "etapa": "Gobernanza",
+            "total_controles": 12,
+            "aprobados": 12,
+            "no_aprobados": 0
+        },
+        {
+            "etapa": "Registro MLflow",
+            "total_controles": 8,
+            "aprobados": 8,
+            "no_aprobados": 0
+        },
+        {
+            "etapa": "Pre promocion",
+            "total_controles": 11,
+            "aprobados": 11,
+            "no_aprobados": 0
+        },
+        {
+            "etapa": "Promocion y rollback",
+            "total_controles": 13,
+            "aprobados": 13,
+            "no_aprobados": 0
+        },
+        {
+            "etapa": "Validacion RACI",
+            "total_controles": 10,
+            "aprobados": 10,
+            "no_aprobados": 0
+        }
+    ],
+    "total_verificaciones": 66,
+    "total_aprobadas": 66,
+    "total_archivos_inventariados": 88,
+    "reproducibilidad": "Se reconstruyeron los modelos y eventos de drift en una segunda computadora, obteniendo resultados coincidentes con las referencias originales.",
+    "reportes_previos_no_encontrados": [],
+    "limitaciones": [
+        "Dataset completamente sintetico.",
+        "Data Drift y Concept Drift disenados de forma controlada.",
+        "Prevalencia elevada de incumplimiento en M11 y M12.",
+        "No se evaluaron formalmente sesgos ni equidad.",
+        "Disponibilidad retrospectiva de etiquetas.",
+        "El mecanismo generador favorece potencialmente a Logistic Regression.",
+        "M11 y M12 utilizados para la decision de promocion.",
+        "No existe autorizacion para decisiones crediticias reales.",
+        "No se implemento un endpoint de produccion.",
+        "La auditoria JSONL local no es inmutable."
+    ],
+    "produccion_real_autorizada": false,
+    "fecha_consolidacion_utc": "2026-12-04T13:58:07.351464+00:00"
+}

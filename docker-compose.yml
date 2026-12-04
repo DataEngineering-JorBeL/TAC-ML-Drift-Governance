@@ -1,0 +1,21 @@
+services:
+
+  jupyter:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: tac-ml-python:1.0
+
+    container_name: tac-jupyter
+
+    ports:
+      - "127.0.0.1:8888:8888"
+
+    volumes:
+      - ./:/app
+
+    environment:
+      TZ: America/Lima
+
+    restart: unless-stopped

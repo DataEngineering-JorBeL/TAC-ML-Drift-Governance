@@ -1,0 +1,9 @@
+control,aprobado
+run_finalizado,True
+version_challenger_disponible,True
+run_challenger_correcto,True
+alias_champion_conservado,True
+alias_challenger_correcto,True
+probabilidades_registry_verificadas,True
+probabilidades_pyfunc_verificadas,True
+metadata_mlflow_almacenado,True

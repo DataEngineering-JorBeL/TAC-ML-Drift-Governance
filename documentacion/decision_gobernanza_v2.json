@@ -1,0 +1,133 @@
+{
+    "decision_id": "GOV-DRIFT-001",
+    "incidente_origen": "DRIFT-001",
+    "modelo": "Incumplimiento_Crediticio",
+    "version_champion": "1",
+    "version_experimental_challenger": "2.0",
+    "run_id_champion": "8bc47d2ff80d4b86af4557d8d0f18415",
+    "dataset_sha256": "b1e651bac884d244f83abba3710a897308b42c597c68269902b6ef5ec70d7e7b",
+    "modelo_challenger_sha256": "1a8a7225b6504a5c461037b5ad219a8ece6c860d5fcb46f8f96d84bebd98e746",
+    "periodo_evaluacion": [
+        11,
+        12
+    ],
+    "registros_evaluados": 10000,
+    "criterios_promocion": {
+        "mejora_minima_auc": 0.02,
+        "tolerancia_recall": 0.0,
+        "tolerancia_brier": 0.0
+    },
+    "metricas_champion": {
+        "periodo": "M11-M12",
+        "registros": 10000,
+        "umbral": 0.25,
+        "accuracy": 0.7898,
+        "precision": 0.8633761607937921,
+        "recall": 0.8684580934101087,
+        "f1": 0.8659096708343965,
+        "auc_roc": 0.7964733665089871,
+        "average_precision": 0.9276189931658292,
+        "brier_score": 0.20026801152554163
+    },
+    "metricas_challenger": {
+        "periodo": "M11-M12",
+        "registros": 10000,
+        "umbral": 0.3,
+        "accuracy": 0.8341,
+        "precision": 0.8605059732958539,
+        "recall": 0.9401151631477928,
+        "f1": 0.8985507246376812,
+        "auc_roc": 0.8447112942165143,
+        "average_precision": 0.9465818279857678,
+        "brier_score": 0.137830116029666
+    },
+    "controles_predictivos": [
+        {
+            "control": "Mejora minima AUC-ROC",
+            "operador": ">=",
+            "valor_requerido": 0.02,
+            "valor_observado": 0.048237927707527106,
+            "aprobado": true
+        },
+        {
+            "control": "Conservacion del Recall",
+            "operador": ">=",
+            "valor_requerido": -0.0,
+            "valor_observado": 0.07165706973768404,
+            "aprobado": true
+        },
+        {
+            "control": "Conservacion del Brier Score",
+            "operador": "<=",
+            "valor_requerido": 0.0,
+            "valor_observado": -0.06243789549587564,
+            "aprobado": true
+        }
+    ],
+    "controles_gobernanza": [
+        {
+            "control": "controles_congelamiento_aprobados",
+            "aprobado": true
+        },
+        {
+            "control": "integridad_challenger",
+            "aprobado": true
+        },
+        {
+            "control": "integridad_dataset",
+            "aprobado": true
+        },
+        {
+            "control": "politica_conservada",
+            "aprobado": true
+        },
+        {
+            "control": "champion_origen_conservado",
+            "aprobado": true
+        },
+        {
+            "control": "champion_run_original",
+            "aprobado": true
+        },
+        {
+            "control": "umbral_challenger_conservado",
+            "aprobado": true
+        },
+        {
+            "control": "prueba_final_correcta",
+            "aprobado": true
+        },
+        {
+            "control": "separacion_temporal_correcta",
+            "aprobado": true
+        },
+        {
+            "control": "sin_solapamiento_desarrollo_prueba",
+            "aprobado": true
+        },
+        {
+            "control": "ambiente_experimental",
+            "aprobado": true
+        },
+        {
+            "control": "sin_autorizacion_produccion_real",
+            "aprobado": true
+        }
+    ],
+    "impacto_organizacional": {
+        "incumplimientos_adicionales_detectados": 560,
+        "reduccion_falsos_negativos_porcentaje": 54.474708171206224,
+        "falsos_positivos_adicionales": 117,
+        "errores_clasificacion_evitados": 443,
+        "variacion_precision": -0.0028701874979382147
+    },
+    "aprobacion_predictiva": true,
+    "aprobacion_gobernanza": true,
+    "aprobacion_final": true,
+    "decision": "APROBADO_EXPERIMENTALMENTE",
+    "accion_autorizada": "HABILITAR_PROMOCION_EXPERIMENTAL",
+    "tipo_aprobacion": "Automatica experimental",
+    "aprobacion_humana_real": false,
+    "produccion_real_autorizada": false,
+    "fecha_decision_utc": "2026-12-04T13:44:37.499705+00:00"
+}

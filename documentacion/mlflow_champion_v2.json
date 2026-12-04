@@ -1,0 +1,45 @@
+{
+    "nombre_modelo": "Incumplimiento_Crediticio",
+    "algoritmo": "Logistic Regression",
+    "version_registry": "2",
+    "version_experimental": "2.0",
+    "run_id": "a76960cd63b74a54aa3bd326c21762c6",
+    "alias": "champion",
+    "model_uri": "models:/Incumplimiento_Crediticio/2",
+    "model_uri_alias": "models:/Incumplimiento_Crediticio@champion",
+    "umbral_clasificacion": 0.3,
+    "version_anterior": "1",
+    "alias_version_anterior": "previous_champion",
+    "estado_aprobacion": "aprobado_experimentalmente",
+    "estado_promocion": "promovido_experimentalmente",
+    "metricas_linea_base_validacion": {
+        "accuracy": 0.7622,
+        "precision": 0.7483613565118268,
+        "recall": 0.8956343792633015,
+        "f1": 0.8154013351963981,
+        "auc_roc": 0.8393571502080688,
+        "average_precision": 0.8756345934919594,
+        "brier_score": 0.16529996391860427
+    },
+    "mes_validacion": 10,
+    "meses_referencia_drift": [
+        6,
+        7,
+        8,
+        9
+    ],
+    "metricas_prueba": {
+        "accuracy": 0.8341,
+        "precision": 0.8605059732958539,
+        "recall": 0.9401151631477928,
+        "f1": 0.8985507246376812,
+        "auc_roc": 0.8447112942165143,
+        "average_precision": 0.9465818279857678,
+        "brier_score": 0.137830116029666
+    },
+    "dataset_sha256": "b1e651bac884d244f83abba3710a897308b42c597c68269902b6ef5ec70d7e7b",
+    "modelo_sha256": "1a8a7225b6504a5c461037b5ad219a8ece6c860d5fcb46f8f96d84bebd98e746",
+    "rollback_verificado": true,
+    "produccion_real_autorizada": false,
+    "fecha_promocion_utc": "2026-12-04T13:51:42.108212+00:00"
+}

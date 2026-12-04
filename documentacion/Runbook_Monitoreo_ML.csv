@@ -1,0 +1,9 @@
+evento,prioridad,accion,responsable
+Fallo de calidad de datos,CRITICA,Bloquear lote e investigar origen,Data Engineer
+PSI entre 0.10 y 0.25,MEDIA,Investigar cambios de distribucion,Data Engineer
+Una variable con PSI critico,ALTA,Investigacion prioritaria,Data Scientist
+Dos o mas variables con PSI critico,ALTA,Evaluar necesidad de reentrenamiento,Data Scientist
+Degradacion predictiva,CRITICA,Evaluar reentrenamiento y riesgos,Model Owner
+Fallo funcional del nuevo modelo,CRITICA,Evaluar rollback a version anterior,MLOps Engineer
+Etiquetas reales no disponibles,MEDIA,Monitorear datos y esperar etiquetas,Data Engineer
+Challenger no supera criterios,ALTA,No promover e investigar alternativas,Model Risk Validator

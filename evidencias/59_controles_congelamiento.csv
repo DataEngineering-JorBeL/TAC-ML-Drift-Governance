@@ -1,0 +1,10 @@
+control,aprobado
+modelo_almacenado,True
+metadatos_almacenados,True
+integridad_modelo,True
+probabilidades_reproducibles,True
+hiperparametros_conservados,True
+umbral_congelado,True
+entrenamiento_correcto,True
+validacion_correcta,True
+periodos_prueba_excluidos,True

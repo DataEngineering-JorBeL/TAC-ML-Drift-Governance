@@ -1,0 +1,12 @@
+control,aprobado
+decision_aprobada,True
+champion_correcto,True
+challenger_correcto,True
+challenger_disponible,True
+run_challenger_correcto,True
+run_finalizado,True
+aprobacion_experimental,True
+integridad_modelo_registrado,True
+umbral_correcto,True
+produccion_real_no_autorizada,True
+controles_registro_aprobados,True
