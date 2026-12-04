@@ -1,16 +1,16 @@
-# \# Detección de Drift y Gobernanza de Modelos de Machine Learning
+#  Detección de Drift y Gobernanza de Modelos de Machine Learning
 
 # 
 
-# \## Tarea Académica Colaborativa — Unidad II
+# # Tarea Académica Colaborativa — Unidad II
 
 # 
 
-# \*\*Caso aplicado:\*\* Predicción de incumplimiento crediticio.
+# **Caso aplicado:** Predicción de incumplimiento crediticio.
 
 # 
 
-# \## 1. Descripción del proyecto
+# # 1. Descripción del proyecto
 
 # 
 
@@ -22,37 +22,37 @@
 
 # 
 
-# \## 2. Tecnologías utilizadas
+# # 2. Tecnologías utilizadas
 
 # 
 
-# \- Python 3.12
+# - Python 3.12
 
-# \- Docker y Docker Compose
+# - Docker y Docker Compose
 
-# \- JupyterLab
+# - JupyterLab
 
-# \- Scikit-learn
+# - Scikit-learn
 
-# \- Pandas y NumPy
+# - Pandas y NumPy
 
-# \- SciPy
+# - SciPy
 
-# \- Matplotlib y Seaborn
+# - Matplotlib y Seaborn
 
-# \- MLflow 2.20.3
+# - MLflow 2.20.3
 
-# \- SQLAlchemy 2.0.38
+# - SQLAlchemy 2.0.38
 
-# \- SQLite
+# - SQLite
 
-# \- Apache Parquet
+# - Apache Parquet
 
-# \- Git y GitHub
+# - Git y GitHub
 
 # 
 
-# \## 3. Estructura del repositorio
+# # 3. Estructura del repositorio
 
 # 
 
@@ -78,101 +78,101 @@
 
 # 
 
-# \## 4. Laboratorios desarrollados
+# # 4. Laboratorios desarrollados
 
 # 
 
-# \### Laboratorio 1. Generación del dataset
+# ## Laboratorio 1. Generación del dataset
 
 # 
 
-# \- Generación de 60,000 registros sintéticos.
+# - Generación de 60,000 registros sintéticos.
 
-# \- Implementación de Data Drift y Concept Drift.
+# - Implementación de Data Drift y Concept Drift.
 
-# \- Controles de calidad e integridad.
+# - Controles de calidad e integridad.
 
-# \- Versionamiento del dataset mediante SHA-256.
-
-# 
-
-# \### Laboratorio 2. Experimentación y entrenamiento
+# - Versionamiento del dataset mediante SHA-256.
 
 # 
 
-# \- Logistic Regression.
-
-# \- Random Forest.
-
-# \- HistGradientBoosting.
-
-# \- Evaluación de métricas predictivas.
-
-# \- Optimización de umbrales de clasificación.
-
-# \- Selección del modelo Champion.
+# ## Laboratorio 2. Experimentación y entrenamiento
 
 # 
 
-# \### Laboratorio 3. Registro y versionamiento
+# - Logistic Regression.
+
+# - Random Forest.
+
+# - HistGradientBoosting.
+
+# - Evaluación de métricas predictivas.
+
+# - Optimización de umbrales de clasificación.
+
+# - Selección del modelo Champion.
 
 # 
 
-# \- MLflow Tracking.
-
-# \- Model Registry.
-
-# \- Model Signature.
-
-# \- Registro de hiperparámetros y métricas.
-
-# \- Asignación del alias Champion.
+# ## Laboratorio 3. Registro y versionamiento
 
 # 
 
-# \### Laboratorio 4. Monitoreo y detección de Drift
+# - MLflow Tracking.
+
+# - Model Registry.
+
+# - Model Signature.
+
+# - Registro de hiperparámetros y métricas.
+
+# - Asignación del alias Champion.
 
 # 
 
-# \- Population Stability Index (PSI).
-
-# \- Prueba Kolmogorov-Smirnov (KS).
-
-# \- Análisis de degradación predictiva.
-
-# \- Brier Score.
-
-# \- Análisis de Concept Drift.
-
-# \- Motor de alertas.
+# ## Laboratorio 4. Monitoreo y detección de Drift
 
 # 
 
-# \### Laboratorio 5. Reentrenamiento y gobernanza
+# - Population Stability Index (PSI).
+
+# - Prueba Kolmogorov-Smirnov (KS).
+
+# - Análisis de degradación predictiva.
+
+# - Brier Score.
+
+# - Análisis de Concept Drift.
+
+# - Motor de alertas.
 
 # 
 
-# \- Sliding Window.
-
-# \- Estrategia Champion–Challenger.
-
-# \- Congelamiento del modelo.
-
-# \- Evaluación final independiente.
-
-# \- Motor de aprobación experimental.
-
-# \- Promoción, rollback y roll forward.
-
-# \- Model Card.
-
-# \- Matriz RACI.
-
-# \- Runbook de monitoreo.
+# ## Laboratorio 5. Reentrenamiento y gobernanza
 
 # 
 
-# \## 5. Principales resultados
+# - Sliding Window.
+
+# - Estrategia Champion–Challenger.
+
+# - Congelamiento del modelo.
+
+# - Evaluación final independiente.
+
+# - Motor de aprobación experimental.
+
+# - Promoción, rollback y roll forward.
+
+# - Model Card.
+
+# - Matriz RACI.
+
+# - Runbook de monitoreo.
+
+# 
+
+# # 5. Principales resultados
 
 # 
 
@@ -194,7 +194,7 @@
 
 # 
 
-# \### Comparación final de modelos
+# ## Comparación final de modelos
 
 # 
 
